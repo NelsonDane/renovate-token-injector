@@ -3,7 +3,7 @@ module github-app-token
 go 1.26.0
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/golangci/golangci-lint v1.64.8
 	golang.org/x/tools v0.53.0
 )
